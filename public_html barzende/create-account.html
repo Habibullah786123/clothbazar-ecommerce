@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<!-- Meta Data -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Comercio - Fashion Shop Ecommerce php Template</title>
+
+	<!-- Fav Icon -->
+	<link rel="apple-touch-icon" sizes="180x180" href="assets/img/fav-icons/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="assets/img/fav-icons/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="assets/img/fav-icons/favicon-16x16.png">
+
+	<!-- Dependency Styles -->
+	<link rel="stylesheet" href="dependencies/bootstrap/css/bootstrap.min.css" type="text/css">
+	<link rel="stylesheet" href="dependencies/fontawesome/css/fontawesome-all.min.css" type="text/css">
+	<link rel="stylesheet" href="dependencies/owl.carousel/css/owl.carousel.min.css" type="text/css">
+	<link rel="stylesheet" href="dependencies/owl.carousel/css/owl.theme.default.min.css" type="text/css">
+	<link rel="stylesheet" href="dependencies/flaticon/css/flaticon.css" type="text/css">
+	<link rel="stylesheet" href="dependencies/wow/css/animate.css" type="text/css">
+	<link rel="stylesheet" href="dependencies/jquery-ui/css/jquery-ui.css" type="text/css">
+	<link rel="stylesheet" href="dependencies/venobox/css/venobox.css" type="text/css">
+	<link rel="stylesheet" href="dependencies/slick-carousel/css/slick.css" type="text/css">
+
+	<!-- Site Stylesheet -->
+	<link rel="stylesheet" href="assets/css/app.css" type="text/css">
+
+
+
+
+</head>
+
+<body id="home-version-1" class="home-version-1" data-style="default">
+
+	<div class="site-content">
+
+		<!--=========================-->
+		<!--=        Login         =-->
+		<!--=========================-->
+		<header id="header" class="header-area">
+			<div class="container-fluid custom-container menu-rel-container">
+				<div class="row">
+					<!-- Logo
+					============================================= -->
+
+					<div class="col-lg-6 col-lg-6-23 col-xl-2">
+						<div class="logo">
+							<a href="index.php">
+								<img src="media/images/logo.png" alt="">
+							</a>
+						</div>
+					</div>
+
+					<!-- Main menu
+					============================================= -->
+
+					<div class="col-lg-12 col-xl-7 col-xl-7-23 order-lg-3 order-xl-2 menu-container">
+						<div class="mainmenu">
+							<ul id="navigation">
+								<li><a href="index.php">home</a>
+								</li>
+								<li class="has-child"><a href="shop.php">Men</a>
+									<ul class="sub-menu">
+										<li><a href="mens_hoodies.php">Hoodies</a></li>
+									</ul>
+								</li>
+								<li class="has-child"><a href="shop.php">Woman</a>
+									<ul class="sub-menu">
+										<li><a href="woman_hoodies.php">Hoodies</a></li>
+									</ul>
+								</li>
+
+								<li><a href="account.php">Orders</a></li>
+								<li><a href="cart.php">Cart</a></li>
+								<li><a href="contact.php">CONTACT</a></li>
+								<li><a href="about.php">About Us</a></li>
+							</ul>
+						</div>
+					</div>
+					<!--Main menu end-->
+
+				</div>
+			</div>
+			<!--Container-Fluid-->
+		</header>
+		<!--Main Header end-->
+		<!--=========================-->
+		<!--=        Mobile Header     =-->
+		<!--=========================-->
+		<header class="mobile-header">
+			<div class="container-fluid custom-container">
+				<div class="row">
+
+					<!-- Mobile menu Opener
+					============================================= -->
+					<div class="col-4">
+						<div class="accordion-wrapper">
+							<a href="#" class="mobile-open"><i class="flaticon-menu-1"></i></a>
+						</div>
+					</div>
+					<div class="col-4">
+						<div class="logo">
+							<a href="index.php">
+								<img src="media/images/logo.png" alt="">
+							</a>
+						</div>
+					</div>
+
+				</div>
+				<!-- /.row end -->
+			</div>
+			<!-- /.container end -->
+		</header>
+
+		<div class="accordion-wrapper">
+
+			<!-- Mobile Menu Navigation
+				============================================= -->
+			<div id="mobilemenu" class="accordion">
+				<ul>
+					<li class="mob-logo"><a href="index.php">
+							<img src="media/images/logo.png" alt="">
+						</a></li>
+
+					<li class="out-link"><a href="index.php">Home</a></li>
+					<li>
+						<a href="#" class="link">Men<i class="fa fa-chevron-down"></i></a>
+						<ul class="submenu">
+							<li><a href="mens_Hoodies.php">Hoodies</a></li>
+						</ul>
+					</li>
+					<li>
+						<a href="#" class="link">Woman<i class="fa fa-chevron-down"></i></a>
+						<ul class="submenu">
+							<li><a href="woman_Hoodies.php">Hoodies</a></li>
+						</ul>
+					</li>
+					<li class="out-link"><a href="account.php">Orders</a></li>
+					<li class="out-link"><a href="cart.php">Cart</a></li>
+					<li class="out-link"><a href="contact.php">Contact</a></li>
+					<li class="out-link"><a href="about.php">About Us</a></li>
+
+
+				</ul>
+
+			</div>
+		</div>
+
+
+		<!--Login  area
+	============================================= -->
+
+		<section class="contact-area">
+			<div class="container-fluid custom-container">
+				<div class="section-heading pb-30">
+					<h3>Create <span>Account</span></h3>
+				</div>
+				<div class="row justify-content-center">
+					<div class="col-sm-9 col-md-8 col-lg-6 col-xl-4">
+						<div class="contact-form login-form">
+							<!-- Registration Form -->
+							<form action="php/register.php" method="post" id="register-form">
+								<div class="row">
+									<div class="col-xl-12">
+										<input type="text" name="first_name" placeholder="First Name*" required>
+									</div>
+									<div class="col-xl-12">
+										<input type="text" name="last_name" placeholder="Last Name*" required>
+									</div>
+									<div class="col-xl-12">
+										<input type="email" name="email" id="email" placeholder="Email*" required>
+									</div>
+									<div class="col-xl-12">
+										<input type="number" name="phone" placeholder="Phone*" required>
+									</div>
+									<div class="col-xl-12">
+										<input type="number" name="cnic" placeholder="CNIC*" required>
+									</div>
+									<div class="col-xl-12">
+										<input type="password" name="password" placeholder="Password*" required>
+									</div>
+									<div class="col-xl-12">
+										<input type="submit" value="CREATE">
+									</div>
+								</div>
+							</form>
+
+							<!-- OTP Verification Form -->
+							<form action="php/verify.php" method="post" id="otp-form" style="display: none;">
+								<div class="row">
+									<div class="col-xl-12">
+										<input type="hidden" name="email" id="otp-email">
+									</div>
+									<div class="col-xl-12">
+										<input type="text" name="otp" placeholder="Enter OTP*" required>
+									</div>
+									<div class="col-xl-12">
+										<input type="submit" value="Verify OTP">
+									</div>
+									<div class="col-xl-12">
+										<button type="button" id="resend-otp" class="btn btn-secondary"
+											onclick="resendOtp()">Resend OTP</button>
+									</div>
+								</div>
+							</form>
+						</div>
+					</div>
+				</div>
+				<!-- /.row end -->
+			</div>
+			<!-- /.container-fluid end -->
+		</section>
+		<!-- /.contact-area end -->
+
+		<script>
+			// Function to show OTP form after registration
+			document.getElementById('register-form').addEventListener('submit', function (event) {
+				event.preventDefault();  // Prevent the form submission
+
+				var form = this;
+
+				// Send form data via AJAX to register.php for OTP generation
+				var formData = new FormData(form);
+
+				fetch('php/register.php', {
+					method: 'POST',
+					body: formData
+				})
+					.then(response => response.text())
+					.then(data => {
+						// Assuming 'data' contains a success message or error
+						if (data.includes('An OTP has been sent')) {
+							// Show OTP form after registration
+							var email = document.getElementById('email').value;
+							document.getElementById('otp-email').value = email;
+							document.getElementById('otp-form').style.display = 'block';
+							form.style.display = 'none';  // Hide registration form
+						} else {
+							alert(data);  // Show any error message
+						}
+					})
+					.catch(error => console.error('Error:', error));
+			});
+
+			// Function to handle OTP resend
+			function resendOtp() {
+				var email = document.getElementById('otp-email').value;
+
+				if (email) {
+					window.location.href = "php/resend_otp.php?email=" + email;
+				} else {
+					alert("Email not found!");
+				}
+			}
+		</script>
+
+
+		<script>
+			// Function to show OTP form after registration
+			document.getElementById('register-form').addEventListener('submit', function (event) {
+				event.preventDefault();  // Prevent the form submission
+
+				// Show OTP form after registration
+				var email = document.getElementById('email').value;
+				document.getElementById('otp-email').value = email;
+				document.getElementById('otp-form').style.display = 'block';
+				this.style.display = 'none';  // Hide registration form
+			});
+
+			// Function to handle OTP resend
+			function resendOtp() {
+				var email = document.getElementById('otp-email').value;
+
+				if (email) {
+					window.location.href = "php/resend_otp.php?email=" + email;
+				} else {
+					alert("Email not found!");
+				}
+			}
+		</script>
+
+		<section class="login-now">
+			<div class="container-fluid custom-container">
+				<div class="col-12">
+					<span>Already have account</span>
+					<a href="login.html" class="btn-two">Login now</a>
+				</div>
+				<!-- /.col-12 -->
+			</div>
+			<!-- /.container-fluid -->
+		</section>
+		<!-- /.login-now -->
+
+
+
+
+
+	</div>
+	<!-- /#site -->
+
+	<!-- Dependency Scripts -->
+	<script src="dependencies/jquery/jquery.min.js"></script>
+	<script src="dependencies/popper.js/popper.min.js"></script>
+	<script src="dependencies/bootstrap/js/bootstrap.min.js"></script>
+	<script src="dependencies/owl.carousel/js/owl.carousel.min.js"></script>
+	<script src="dependencies/wow/js/wow.min.js"></script>
+	<script src="dependencies/isotope-layout/js/isotope.pkgd.min.js"></script>
+	<script src="dependencies/imagesloaded/js/imagesloaded.pkgd.min.js"></script>
+	<script src="dependencies/jquery.countdown/js/jquery.countdown.min.js"></script>
+	<script src="dependencies/gmap3/js/gmap3.min.js"></script>
+	<script src="dependencies/venobox/js/venobox.min.js"></script>
+	<script src="dependencies/slick-carousel/js/slick.js"></script>
+	<script src="dependencies/headroom/js/headroom.js"></script>
+	<script src="dependencies/jquery-ui/js/jquery-ui.min.js"></script>
+	<!--Google map api -->
+
+
+	<!-- Site Scripts -->
+	<script src="assets/js/app.js"></script>
+
+</body>
+
+</php>

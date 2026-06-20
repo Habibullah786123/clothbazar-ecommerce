@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    /* Modal Styles */
+    .modal {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 1000;
+    }
+    
+    .modal-content {
+        background: #fff;
+        padding: 20px;
+        border-radius: 4px;
+        text-align: center;
+    }
+    
+    .modal-footer {
+        margin-top: 20px;
+    }
+    
+    .btn {
+        background: #007bff;
+        color: #fff;
+        padding: 10px 20px;
+        text-decoration: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    
+    .modal-close {
+        background: #dc3545;
+    }
+    </style>
+    
+<body>
+    
+<!-- Modal Structure -->
+<div id="successModal" class="modal" >
+    <div class="modal-content">
+        <h4>Order Confirmation</h4>
+        <p>Order placed successfully!</p>
+    </div>
+    <div class="modal-footer">
+        <a href="index.php" class="modal-close btn">continue shoping</a>
+    </div>
+</div>
+
+<script>
+// JavaScript to show modal
+function showModal() {
+    document.getElementById('successModal').style.display = 'flex';
+}
+
+function closeModal() {
+    document.getElementById('successModal').style.display = 'none';
+}
+
+document.querySelector('.modal-close').addEventListener('click', closeModal);
+</script>
+</body>
+</html>
